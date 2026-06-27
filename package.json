@@ -20,7 +20,7 @@
     "webpack": "^5.95.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.25.8",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.25.8",
     "@faker-js/faker": "^8.4.1",
     "@playwright/test": "^1.48.1",
